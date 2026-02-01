@@ -1,0 +1,4 @@
+<!-- res/drawable/bg_status_unavailable.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#1AF44336"/> <!-- Merah transparan --><corners android:radius="16dp"/>
+</shape>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cache directory for temporary camera files -->
+    <cache-path
+        name="cache_images"
+        path="." />
+    
+    <!-- External files directory -->
+    <external-files-path
+        name="external_files"
+        path="." />
+    
+    <!-- Internal files directory -->
+    <files-path
+        name="files"
+        path="." />
+    
+    <!-- Photos subdirectory -->
+    <files-path
+        name="photos"
+        path="photos/" />
+    
+    <!-- Uploads subdirectory -->
+    <files-path
+        name="uploads"
+        path="uploads/" />
+</paths>
